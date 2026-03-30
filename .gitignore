@@ -1,0 +1,10 @@
+# NixOS Deployment Git Ignore
+result
+result-*
+builds/
+nixos-builds/
+*.tmp
+*.age.tmp
+.DS_Store
+*.swp
+*.log
